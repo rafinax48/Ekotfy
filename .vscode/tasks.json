@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cmake: build",
+      "type": "shell",
+      "command": "cmake",
+      "args": [
+        "--build",
+        "build",
+        "--config",
+        "Debug"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "run: music_app (windows)",
+      "type": "shell",
+      "windows": {
+        "command": "cmd",
+        "args": [
+          "/C",
+          "\"${workspaceFolder}\\build\\music_app.exe\" & pause"
+        ]
+      },
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always",
+        "showReuseMessage": false
+      },
+      "dependsOn": ["cmake: build"],
+      "problemMatcher": []
+    }
+  ]
+}

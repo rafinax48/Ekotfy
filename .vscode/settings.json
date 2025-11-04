@@ -1,0 +1,23 @@
+{
+    // Gunakan toolchain UCRT64 secara default
+    "cmake.generator": "Ninja",
+    "cmake.configureSettings": {
+        "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe"
+    },
+    // Folder build otomatis
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    // Aktifkan IntelliSense sesuai konfigurasi CMake
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    // Mode debug default
+    "cmake.buildType": "Debug",
+    // Jalankan di terminal MSYS2 (opsional tapi direkomendasikan)
+    "terminal.integrated.profiles.windows": {
+        "MSYS2 UCRT64": {
+            "path": "C:\\msys64\\ucrt64.exe",
+            "args": ["-defterm", "-no-start", "-here"],
+            "icon": "terminal-bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "MSYS2 UCRT64"
+}
